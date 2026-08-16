@@ -1,0 +1,23 @@
+# Secrets
+.env
+!.env.example
+.kaggle/
+kaggle.json
+
+# Local data and archives
+dataset.csv
+*.zip
+results/part2_output.txt
+UPLOAD_TO_GITHUB/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
