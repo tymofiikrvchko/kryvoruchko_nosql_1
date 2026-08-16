@@ -2,7 +2,7 @@
 // Run: mongosh "$MONGO_URI" --file queries/part3_aggregations.js
 
 const spotifyDb = db.getSiblingDB("spotify");
-const MOOD_THRESHOLD = 0.5; // The assignment omits a boundary; >= 0.5 means "high".
+const MOOD_THRESHOLD = 0.5; // Межа між категоріями high і low.
 
 function printHeading(title) {
   print(`\n=== ${title} ===`);
@@ -130,7 +130,7 @@ genreRanking100.forEach((document) => printjson(document));
 printHeading("3.3 Найбільш танцювальний жанр (перший у рейтингу)");
 printjson(genreRanking100[0]);
 
-// These two controlled experiments provide factual evidence for the README answers.
+// Перевірка чутливості результатів до зміни порогів.
 printHeading("Експеримент 3.1: топ-10 із порогом >= 1 трек");
 printCursor(
   spotifyDb.tracks.aggregate(topArtistsPipeline(1), { allowDiskUse: true })

@@ -82,8 +82,7 @@ printjson(baselineIndexes);
 const unexpectedIndexes = baselineIndexes.filter((index) => index.name !== "_id_");
 if (unexpectedIndexes.length > 0) {
   print(
-    "УВАГА: залишилися сторонні індекси. Для строгого baseline виконайте тест " +
-      "на чистій tracks або поясніть їх вплив у README."
+    "УВАГА: сторонні індекси змінюють baseline; очікується лише індекс _id_."
   );
 }
 

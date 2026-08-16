@@ -12,13 +12,13 @@ CSV до MongoDB Atlas, перехід від плоскої таблиці до
 - [x] Реалізовано завантаження, валідацію типів і пакетну вставку.
 - [x] Реалізовано трансформацію `tracks_raw` → `tracks` через Aggregation Pipeline.
 - [x] Реалізовано всі запити частин 2–4, включно з `$lookup`, `$unwind` та `explain()`.
-- [x] Python-завантажувач перевірено на CSV; JS-файли пройшли grammar check.
+- [x] Python-завантажувач перевірено на CSV; синтаксис JS-файлів перевірено.
 - [x] MQL-файли виконано через `mongosh` на власному Atlas.
 - [x] Додано фактичні результати частини 3 та `explain()` до `results/`.
-- [x] Термінальний evidence збережено без URI та пароля.
+- [x] Вивід термінала збережено без URI та пароля.
 
 Фактичний запуск виконано 15 серпня 2026 року на MongoDB Atlas 8.0.29. Повний
-термінальний evidence доступний у
+вивід термінала доступний у
 [`results/part4_explain.txt`](results/part4_explain.txt), тому числові висновки
 нижче можна відтворити й перевірити.
 
@@ -105,7 +105,7 @@ kaggle datasets download -d maharshipandya/-spotify-tracks-dataset --unzip
 Заповнити локальний `.env`:
 
 ```dotenv
-MONGO_URI="mongodb+srv://USER:URL_ENCODED_PASSWORD@CLUSTER.mongodb.net/?retryWrites=true&w=majority"
+MONGO_URI="<PASTE_YOUR_ATLAS_CONNECTION_STRING_HERE>"
 ```
 
 `.env` ігнорується Git. Перевірка перед комітом:
@@ -494,20 +494,3 @@ db.tracks.find(
 - [MongoDB: Equality–Sort–Range guideline](https://www.mongodb.com/docs/manual/tutorial/equality-sort-range-guideline/)
 - [MongoDB: query optimization і covered queries](https://www.mongodb.com/docs/manual/core/query-optimization/)
 - [MongoDB: поля результату `explain()`](https://www.mongodb.com/docs/manual/reference/explain-results/)
-
-## Перед здачею
-
-1. Завантажити код до репозиторію `kryvoruchko_nosql_1`.
-2. У полі LMS вказати, чи приймається перша прохідна оцінка, чи робота буде
-   доопрацьовуватися заради вищого бала.
-3. За бажанням доповнити висновки власними спостереженнями — це
-   важлива частина вимог курсу.
-
-Безпечний ZIP треба створювати з committed-файлів, а не архівувати всю робочу
-папку: інакше туди можуть потрапити `.env`, `.venv` і `dataset.csv`.
-
-```bash
-git add .
-git commit -m "Complete MongoDB Spotify analytics assignment"
-git archive --format=zip --output ../kryvoruchko_nosql_1.zip HEAD
-```
