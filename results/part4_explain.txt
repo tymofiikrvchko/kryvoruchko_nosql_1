@@ -1,0 +1,327 @@
+
+=== 4.1 Індекси перед baseline ===
+[
+  {
+    v: 2,
+    key: {
+      _id: 1
+    },
+    name: '_id_'
+  }
+]
+
+=== 4.1 ДО індексу: точний запит без hint ===
+{
+  label: 'task_1_before',
+  stages: [
+    'COLLSCAN',
+    'SORT'
+  ],
+  indexes: [],
+  nReturned: 354,
+  totalDocsExamined: 113999,
+  totalKeysExamined: 0,
+  executionTimeMillis: 86,
+  winningPlan: {
+    isCached: false,
+    stage: 'SORT',
+    sortPattern: {
+      popularity: -1
+    },
+    memLimit: 33554432,
+    type: 'simple',
+    inputStage: {
+      stage: 'COLLSCAN',
+      filter: {
+        '$and': [
+          {
+            track_genre: {
+              '$eq': 'pop'
+            }
+          },
+          {
+            'audio_features.danceability': {
+              '$gte': 0.7
+            }
+          }
+        ]
+      },
+      direction: 'forward'
+    }
+  }
+}
+
+=== 4.1 ПІСЛЯ індексу: рішення оптимізатора без hint ===
+{
+  label: 'task_1_after',
+  stages: [
+    'FETCH',
+    'IXSCAN'
+  ],
+  indexes: [
+    'idx_genre_popularity_danceability'
+  ],
+  nReturned: 354,
+  totalDocsExamined: 354,
+  totalKeysExamined: 412,
+  executionTimeMillis: 2,
+  winningPlan: {
+    isCached: false,
+    stage: 'FETCH',
+    inputStage: {
+      stage: 'IXSCAN',
+      keyPattern: {
+        track_genre: 1,
+        popularity: -1,
+        'audio_features.danceability': 1
+      },
+      indexName: 'idx_genre_popularity_danceability',
+      isMultiKey: false,
+      multiKeyPaths: {
+        track_genre: [],
+        popularity: [],
+        'audio_features.danceability': []
+      },
+      isUnique: false,
+      isSparse: false,
+      isPartial: false,
+      indexVersion: 2,
+      direction: 'forward',
+      indexBounds: {
+        track_genre: [
+          '["pop", "pop"]'
+        ],
+        popularity: [
+          '[MaxKey, MinKey]'
+        ],
+        'audio_features.danceability': [
+          '[0.7, inf.0]'
+        ]
+      }
+    }
+  }
+}
+
+=== 4.2 ДО складеного індексу ===
+{
+  label: 'task_2_before',
+  stages: [
+    'COLLSCAN'
+  ],
+  indexes: [],
+  nReturned: 16141,
+  totalDocsExamined: 113999,
+  totalKeysExamined: 0,
+  executionTimeMillis: 132,
+  winningPlan: {
+    isCached: false,
+    stage: 'COLLSCAN',
+    filter: {
+      '$and': [
+        {
+          explicit: {
+            '$eq': false
+          }
+        },
+        {
+          'audio_features.speechiness': {
+            '$lt': 0.1
+          }
+        },
+        {
+          'audio_features.instrumentalness': {
+            '$gt': 0.5
+          }
+        }
+      ]
+    },
+    direction: 'forward'
+  }
+}
+
+=== 4.2 ПІСЛЯ складеного індексу ===
+{
+  label: 'task_2_after',
+  stages: [
+    'FETCH',
+    'IXSCAN'
+  ],
+  indexes: [
+    'idx_work_explicit_instrumentalness_speechiness'
+  ],
+  nReturned: 16141,
+  totalDocsExamined: 16141,
+  totalKeysExamined: 16602,
+  executionTimeMillis: 41,
+  winningPlan: {
+    isCached: false,
+    stage: 'FETCH',
+    inputStage: {
+      stage: 'IXSCAN',
+      keyPattern: {
+        explicit: 1,
+        'audio_features.instrumentalness': 1,
+        'audio_features.speechiness': 1
+      },
+      indexName: 'idx_work_explicit_instrumentalness_speechiness',
+      isMultiKey: false,
+      multiKeyPaths: {
+        explicit: [],
+        'audio_features.instrumentalness': [],
+        'audio_features.speechiness': []
+      },
+      isUnique: false,
+      isSparse: false,
+      isPartial: false,
+      indexVersion: 2,
+      direction: 'forward',
+      indexBounds: {
+        explicit: [
+          '[false, false]'
+        ],
+        'audio_features.instrumentalness': [
+          '(0.5, inf.0]'
+        ],
+        'audio_features.speechiness': [
+          '[-inf.0, 0.1)'
+        ]
+      }
+    }
+  }
+}
+
+=== 4.3 Початковий запит без проєкції (не covered) ===
+{
+  label: 'task_3_original_uncovered',
+  stages: [
+    'FETCH',
+    'IXSCAN'
+  ],
+  indexes: [
+    'idx_genre_popularity_danceability'
+  ],
+  nReturned: 317,
+  totalDocsExamined: 317,
+  totalKeysExamined: 317,
+  executionTimeMillis: 0,
+  winningPlan: {
+    isCached: false,
+    stage: 'FETCH',
+    inputStage: {
+      stage: 'IXSCAN',
+      keyPattern: {
+        track_genre: 1,
+        popularity: -1,
+        'audio_features.danceability': 1
+      },
+      indexName: 'idx_genre_popularity_danceability',
+      isMultiKey: false,
+      multiKeyPaths: {
+        track_genre: [],
+        popularity: [],
+        'audio_features.danceability': []
+      },
+      isUnique: false,
+      isSparse: false,
+      isPartial: false,
+      indexVersion: 2,
+      direction: 'forward',
+      indexBounds: {
+        track_genre: [
+          '["pop", "pop"]'
+        ],
+        popularity: [
+          '[inf.0, 70]'
+        ],
+        'audio_features.danceability': [
+          '[MinKey, MaxKey]'
+        ]
+      }
+    }
+  }
+}
+
+=== 4.3 Контрольний covered-варіант із вузькою проєкцією ===
+{
+  label: 'task_3_projection_covered',
+  stages: [
+    'IXSCAN',
+    'PROJECTION_COVERED'
+  ],
+  indexes: [
+    'idx_genre_popularity_danceability'
+  ],
+  nReturned: 317,
+  totalDocsExamined: 0,
+  totalKeysExamined: 317,
+  executionTimeMillis: 0,
+  winningPlan: {
+    isCached: false,
+    stage: 'PROJECTION_COVERED',
+    transformBy: {
+      _id: 0,
+      track_genre: 1,
+      popularity: 1
+    },
+    inputStage: {
+      stage: 'IXSCAN',
+      keyPattern: {
+        track_genre: 1,
+        popularity: -1,
+        'audio_features.danceability': 1
+      },
+      indexName: 'idx_genre_popularity_danceability',
+      isMultiKey: false,
+      multiKeyPaths: {
+        track_genre: [],
+        popularity: [],
+        'audio_features.danceability': []
+      },
+      isUnique: false,
+      isSparse: false,
+      isPartial: false,
+      indexVersion: 2,
+      direction: 'forward',
+      indexBounds: {
+        track_genre: [
+          '["pop", "pop"]'
+        ],
+        popularity: [
+          '[inf.0, 70]'
+        ],
+        'audio_features.danceability': [
+          '[MinKey, MaxKey]'
+        ]
+      }
+    }
+  }
+}
+
+Створені індекси:
+[
+  {
+    v: 2,
+    key: {
+      _id: 1
+    },
+    name: '_id_'
+  },
+  {
+    v: 2,
+    key: {
+      track_genre: 1,
+      popularity: -1,
+      'audio_features.danceability': 1
+    },
+    name: 'idx_genre_popularity_danceability'
+  },
+  {
+    v: 2,
+    key: {
+      explicit: 1,
+      'audio_features.instrumentalness': 1,
+      'audio_features.speechiness': 1
+    },
+    name: 'idx_work_explicit_instrumentalness_speechiness'
+  }
+]

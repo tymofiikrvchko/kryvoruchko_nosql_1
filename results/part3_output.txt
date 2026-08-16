@@ -1,0 +1,1792 @@
+
+=== 3.1 Топ-10 виконавців (щонайменше 5 треків) ===
+{
+  track_count: 5,
+  artist: 'Olivia Rodrigo',
+  avg_popularity: 87.4
+}
+{
+  track_count: 12,
+  artist: 'Måneskin',
+  avg_popularity: 83.7
+}
+{
+  track_count: 11,
+  artist: 'Lil Nas X',
+  avg_popularity: 83.5
+}
+{
+  track_count: 5,
+  artist: 'One Direction',
+  avg_popularity: 83
+}
+{
+  track_count: 5,
+  artist: 'TV Girl',
+  avg_popularity: 82
+}
+{
+  track_count: 6,
+  artist: 'Bomba Estéreo',
+  avg_popularity: 81.5
+}
+{
+  track_count: 7,
+  artist: 'Mora',
+  avg_popularity: 79.7
+}
+{
+  track_count: 7,
+  artist: 'Beach Bunny',
+  avg_popularity: 79.4
+}
+{
+  track_count: 9,
+  artist: 'Mitski',
+  avg_popularity: 78.9
+}
+{
+  track_count: 7,
+  artist: 'Jhay Cortez',
+  avg_popularity: 78.7
+}
+
+=== 3.2 Розподіл треків за настроєм ===
+{
+  track_count: 43404,
+  mood: 'happy'
+}
+{
+  track_count: 38761,
+  mood: 'angry'
+}
+{
+  track_count: 23086,
+  mood: 'sad'
+}
+{
+  track_count: 8748,
+  mood: 'calm'
+}
+
+=== 3.3 Повний рейтинг жанрів із >= 100 треками ===
+{
+  track_count: 1000,
+  genre: 'kids',
+  avg_danceability: 0.779,
+  avg_energy: 0.613,
+  avg_valence: 0.681
+}
+{
+  track_count: 1000,
+  genre: 'chicago-house',
+  avg_danceability: 0.766,
+  avg_energy: 0.733,
+  avg_valence: 0.587
+}
+{
+  track_count: 1000,
+  genre: 'reggaeton',
+  avg_danceability: 0.759,
+  avg_energy: 0.739,
+  avg_valence: 0.643
+}
+{
+  track_count: 1000,
+  genre: 'latino',
+  avg_danceability: 0.757,
+  avg_energy: 0.732,
+  avg_valence: 0.63
+}
+{
+  track_count: 1000,
+  genre: 'reggae',
+  avg_danceability: 0.745,
+  avg_energy: 0.726,
+  avg_valence: 0.648
+}
+{
+  track_count: 1000,
+  genre: 'hip-hop',
+  avg_danceability: 0.736,
+  avg_energy: 0.683,
+  avg_valence: 0.551
+}
+{
+  track_count: 1000,
+  genre: 'dancehall',
+  avg_danceability: 0.734,
+  avg_energy: 0.685,
+  avg_valence: 0.629
+}
+{
+  track_count: 1000,
+  genre: 'minimal-techno',
+  avg_danceability: 0.729,
+  avg_energy: 0.68,
+  avg_valence: 0.284
+}
+{
+  track_count: 1000,
+  genre: 'detroit-techno',
+  avg_danceability: 0.723,
+  avg_energy: 0.711,
+  avg_valence: 0.469
+}
+{
+  track_count: 1000,
+  genre: 'latin',
+  avg_danceability: 0.722,
+  avg_energy: 0.727,
+  avg_valence: 0.631
+}
+{
+  track_count: 1000,
+  genre: 'children',
+  avg_danceability: 0.716,
+  avg_energy: 0.495,
+  avg_valence: 0.694
+}
+{
+  track_count: 1000,
+  genre: 'deep-house',
+  avg_danceability: 0.71,
+  avg_energy: 0.742,
+  avg_valence: 0.447
+}
+{
+  track_count: 1000,
+  genre: 'sad',
+  avg_danceability: 0.692,
+  avg_energy: 0.462,
+  avg_valence: 0.422
+}
+{
+  track_count: 1000,
+  genre: 'dance',
+  avg_danceability: 0.688,
+  avg_energy: 0.709,
+  avg_valence: 0.553
+}
+{
+  track_count: 1000,
+  genre: 'study',
+  avg_danceability: 0.685,
+  avg_energy: 0.411,
+  avg_valence: 0.403
+}
+{
+  track_count: 1000,
+  genre: 'techno',
+  avg_danceability: 0.684,
+  avg_energy: 0.746,
+  avg_valence: 0.322
+}
+{
+  track_count: 1000,
+  genre: 'j-dance',
+  avg_danceability: 0.681,
+  avg_energy: 0.704,
+  avg_valence: 0.564
+}
+{
+  track_count: 1000,
+  genre: 'funk',
+  avg_danceability: 0.678,
+  avg_energy: 0.633,
+  avg_valence: 0.6
+}
+{
+  track_count: 1000,
+  genre: 'disco',
+  avg_danceability: 0.677,
+  avg_energy: 0.738,
+  avg_valence: 0.671
+}
+{
+  track_count: 1000,
+  genre: 'afrobeat',
+  avg_danceability: 0.67,
+  avg_energy: 0.703,
+  avg_valence: 0.699
+}
+{
+  track_count: 1000,
+  genre: 'house',
+  avg_danceability: 0.669,
+  avg_energy: 0.755,
+  avg_valence: 0.495
+}
+{
+  track_count: 1000,
+  genre: 'salsa',
+  avg_danceability: 0.668,
+  avg_energy: 0.725,
+  avg_valence: 0.815
+}
+{
+  track_count: 1000,
+  genre: 'party',
+  avg_danceability: 0.667,
+  avg_energy: 0.871,
+  avg_valence: 0.681
+}
+{
+  track_count: 1000,
+  genre: 'chill',
+  avg_danceability: 0.664,
+  avg_energy: 0.427,
+  avg_valence: 0.404
+}
+{
+  track_count: 1000,
+  genre: 'electronic',
+  avg_danceability: 0.653,
+  avg_energy: 0.695,
+  avg_valence: 0.392
+}
+{
+  track_count: 1000,
+  genre: 'electro',
+  avg_danceability: 0.652,
+  avg_energy: 0.665,
+  avg_valence: 0.467
+}
+{
+  track_count: 1000,
+  genre: 'french',
+  avg_danceability: 0.651,
+  avg_energy: 0.595,
+  avg_valence: 0.43
+}
+{
+  track_count: 1000,
+  genre: 'forro',
+  avg_danceability: 0.65,
+  avg_energy: 0.79,
+  avg_valence: 0.761
+}
+{
+  track_count: 1000,
+  genre: 'edm',
+  avg_danceability: 0.648,
+  avg_energy: 0.756,
+  avg_valence: 0.465
+}
+{
+  track_count: 999,
+  genre: 'k-pop',
+  avg_danceability: 0.648,
+  avg_energy: 0.676,
+  avg_valence: 0.557
+}
+{
+  track_count: 1000,
+  genre: 'breakbeat',
+  avg_danceability: 0.646,
+  avg_energy: 0.853,
+  avg_valence: 0.475
+}
+{
+  track_count: 1000,
+  genre: 'trip-hop',
+  avg_danceability: 0.635,
+  avg_energy: 0.622,
+  avg_valence: 0.478
+}
+{
+  track_count: 1000,
+  genre: 'pop',
+  avg_danceability: 0.63,
+  avg_energy: 0.606,
+  avg_valence: 0.506
+}
+{
+  track_count: 1000,
+  genre: 'malay',
+  avg_danceability: 0.629,
+  avg_energy: 0.578,
+  avg_valence: 0.502
+}
+{
+  track_count: 1000,
+  genre: 'progressive-house',
+  avg_danceability: 0.624,
+  avg_energy: 0.813,
+  avg_valence: 0.365
+}
+{
+  track_count: 1000,
+  genre: 'synth-pop',
+  avg_danceability: 0.621,
+  avg_energy: 0.713,
+  avg_valence: 0.586
+}
+{
+  track_count: 1000,
+  genre: 'turkish',
+  avg_danceability: 0.616,
+  avg_energy: 0.61,
+  avg_valence: 0.462
+}
+{
+  track_count: 1000,
+  genre: 'r-n-b',
+  avg_danceability: 0.614,
+  avg_energy: 0.638,
+  avg_valence: 0.633
+}
+{
+  track_count: 1000,
+  genre: 'indie-pop',
+  avg_danceability: 0.604,
+  avg_energy: 0.561,
+  avg_valence: 0.461
+}
+{
+  track_count: 1000,
+  genre: 'spanish',
+  avg_danceability: 0.604,
+  avg_energy: 0.708,
+  avg_valence: 0.548
+}
+{
+  track_count: 1000,
+  genre: 'club',
+  avg_danceability: 0.603,
+  avg_energy: 0.722,
+  avg_valence: 0.368
+}
+{
+  track_count: 1000,
+  genre: 'soul',
+  avg_danceability: 0.6,
+  avg_energy: 0.534,
+  avg_valence: 0.523
+}
+{
+  track_count: 1000,
+  genre: 'emo',
+  avg_danceability: 0.599,
+  avg_energy: 0.67,
+  avg_valence: 0.441
+}
+{
+  track_count: 1000,
+  genre: 'pop-film',
+  avg_danceability: 0.597,
+  avg_energy: 0.605,
+  avg_valence: 0.529
+}
+{
+  track_count: 1000,
+  genre: 'indian',
+  avg_danceability: 0.592,
+  avg_energy: 0.567,
+  avg_valence: 0.463
+}
+{
+  track_count: 1000,
+  genre: 'sertanejo',
+  avg_danceability: 0.592,
+  avg_energy: 0.71,
+  avg_valence: 0.619
+}
+{
+  track_count: 1000,
+  genre: 'swedish',
+  avg_danceability: 0.59,
+  avg_energy: 0.622,
+  avg_valence: 0.533
+}
+{
+  track_count: 1000,
+  genre: 'indie',
+  avg_danceability: 0.587,
+  avg_energy: 0.556,
+  avg_valence: 0.468
+}
+{
+  track_count: 1000,
+  genre: 'groove',
+  avg_danceability: 0.584,
+  avg_energy: 0.764,
+  avg_valence: 0.426
+}
+{
+  track_count: 1000,
+  genre: 'trance',
+  avg_danceability: 0.583,
+  avg_energy: 0.845,
+  avg_valence: 0.277
+}
+{
+  track_count: 1000,
+  genre: 'ska',
+  avg_danceability: 0.581,
+  avg_energy: 0.793,
+  avg_valence: 0.697
+}
+{
+  track_count: 1000,
+  genre: 'pagode',
+  avg_danceability: 0.578,
+  avg_energy: 0.712,
+  avg_valence: 0.688
+}
+{
+  track_count: 1000,
+  genre: 'comedy',
+  avg_danceability: 0.577,
+  avg_energy: 0.7,
+  avg_valence: 0.455
+}
+{
+  track_count: 1000,
+  genre: 'dub',
+  avg_danceability: 0.575,
+  avg_energy: 0.715,
+  avg_valence: 0.387
+}
+{
+  track_count: 1000,
+  genre: 'samba',
+  avg_danceability: 0.575,
+  avg_energy: 0.673,
+  avg_valence: 0.693
+}
+{
+  track_count: 1000,
+  genre: 'mpb',
+  avg_danceability: 0.574,
+  avg_energy: 0.58,
+  avg_valence: 0.556
+}
+{
+  track_count: 1000,
+  genre: 'honky-tonk',
+  avg_danceability: 0.571,
+  avg_energy: 0.367,
+  avg_valence: 0.632
+}
+{
+  track_count: 1000,
+  genre: 'blues',
+  avg_danceability: 0.569,
+  avg_energy: 0.582,
+  avg_valence: 0.604
+}
+{
+  track_count: 1000,
+  genre: 'brazil',
+  avg_danceability: 0.563,
+  avg_energy: 0.621,
+  avg_valence: 0.47
+}
+{
+  track_count: 1000,
+  genre: 'singer-songwriter',
+  avg_danceability: 0.562,
+  avg_energy: 0.434,
+  avg_valence: 0.414
+}
+{
+  track_count: 1000,
+  genre: 'songwriter',
+  avg_danceability: 0.562,
+  avg_energy: 0.434,
+  avg_valence: 0.414
+}
+{
+  track_count: 1000,
+  genre: 'rockabilly',
+  avg_danceability: 0.561,
+  avg_energy: 0.659,
+  avg_valence: 0.727
+}
+{
+  track_count: 1000,
+  genre: 'alternative',
+  avg_danceability: 0.56,
+  avg_energy: 0.72,
+  avg_valence: 0.496
+}
+{
+  track_count: 1000,
+  genre: 'folk',
+  avg_danceability: 0.559,
+  avg_energy: 0.546,
+  avg_valence: 0.491
+}
+{
+  track_count: 1000,
+  genre: 'country',
+  avg_danceability: 0.555,
+  avg_energy: 0.597,
+  avg_valence: 0.521
+}
+{
+  track_count: 1000,
+  genre: 'happy',
+  avg_danceability: 0.553,
+  avg_energy: 0.911,
+  avg_valence: 0.327
+}
+{
+  track_count: 1000,
+  genre: 'j-pop',
+  avg_danceability: 0.552,
+  avg_energy: 0.68,
+  avg_valence: 0.542
+}
+{
+  track_count: 1000,
+  genre: 'rock-n-roll',
+  avg_danceability: 0.55,
+  avg_energy: 0.527,
+  avg_valence: 0.67
+}
+{
+  track_count: 1000,
+  genre: 'acoustic',
+  avg_danceability: 0.55,
+  avg_energy: 0.435,
+  avg_valence: 0.424
+}
+{
+  track_count: 1000,
+  genre: 'j-idol',
+  avg_danceability: 0.549,
+  avg_energy: 0.869,
+  avg_valence: 0.578
+}
+{
+  track_count: 1000,
+  genre: 'cantopop',
+  avg_danceability: 0.548,
+  avg_energy: 0.462,
+  avg_valence: 0.394
+}
+{
+  track_count: 1000,
+  genre: 'mandopop',
+  avg_danceability: 0.547,
+  avg_energy: 0.498,
+  avg_valence: 0.35
+}
+{
+  track_count: 1000,
+  genre: 'hardcore',
+  avg_danceability: 0.546,
+  avg_energy: 0.842,
+  avg_valence: 0.496
+}
+{
+  track_count: 1000,
+  genre: 'rock',
+  avg_danceability: 0.544,
+  avg_energy: 0.679,
+  avg_valence: 0.539
+}
+{
+  track_count: 1000,
+  genre: 'guitar',
+  avg_danceability: 0.54,
+  avg_energy: 0.325,
+  avg_valence: 0.432
+}
+{
+  track_count: 1000,
+  genre: 'hardstyle',
+  avg_danceability: 0.539,
+  avg_energy: 0.901,
+  avg_valence: 0.312
+}
+{
+  track_count: 1000,
+  genre: 'tango',
+  avg_danceability: 0.538,
+  avg_energy: 0.373,
+  avg_valence: 0.584
+}
+{
+  track_count: 1000,
+  genre: 'anime',
+  avg_danceability: 0.537,
+  avg_energy: 0.674,
+  avg_valence: 0.434
+}
+{
+  track_count: 1000,
+  genre: 'drum-and-bass',
+  avg_danceability: 0.535,
+  avg_energy: 0.877,
+  avg_valence: 0.321
+}
+{
+  track_count: 1000,
+  genre: 'bluegrass',
+  avg_danceability: 0.535,
+  avg_energy: 0.53,
+  avg_valence: 0.635
+}
+{
+  track_count: 1000,
+  genre: 'alt-rock',
+  avg_danceability: 0.534,
+  avg_energy: 0.754,
+  avg_valence: 0.518
+}
+{
+  track_count: 1000,
+  genre: 'industrial',
+  avg_danceability: 0.53,
+  avg_energy: 0.862,
+  avg_valence: 0.425
+}
+{
+  track_count: 1000,
+  genre: 'idm',
+  avg_danceability: 0.528,
+  avg_energy: 0.555,
+  avg_valence: 0.303
+}
+{
+  track_count: 1000,
+  genre: 'german',
+  avg_danceability: 0.524,
+  avg_energy: 0.532,
+  avg_valence: 0.379
+}
+{
+  track_count: 1000,
+  genre: 'dubstep',
+  avg_danceability: 0.518,
+  avg_energy: 0.759,
+  avg_valence: 0.272
+}
+{
+  track_count: 1000,
+  genre: 'jazz',
+  avg_danceability: 0.51,
+  avg_energy: 0.353,
+  avg_valence: 0.49
+}
+{
+  track_count: 1000,
+  genre: 'j-rock',
+  avg_danceability: 0.509,
+  avg_energy: 0.761,
+  avg_valence: 0.538
+}
+{
+  track_count: 1000,
+  genre: 'punk-rock',
+  avg_danceability: 0.507,
+  avg_energy: 0.81,
+  avg_valence: 0.567
+}
+{
+  track_count: 1000,
+  genre: 'psych-rock',
+  avg_danceability: 0.503,
+  avg_energy: 0.562,
+  avg_valence: 0.565
+}
+{
+  track_count: 1000,
+  genre: 'british',
+  avg_danceability: 0.501,
+  avg_energy: 0.507,
+  avg_valence: 0.44
+}
+{
+  track_count: 1000,
+  genre: 'punk',
+  avg_danceability: 0.5,
+  avg_energy: 0.81,
+  avg_valence: 0.556
+}
+{
+  track_count: 1000,
+  genre: 'garage',
+  avg_danceability: 0.484,
+  avg_energy: 0.744,
+  avg_valence: 0.518
+}
+{
+  track_count: 1000,
+  genre: 'hard-rock',
+  avg_danceability: 0.482,
+  avg_energy: 0.795,
+  avg_valence: 0.514
+}
+{
+  track_count: 1000,
+  genre: 'goth',
+  avg_danceability: 0.479,
+  avg_energy: 0.741,
+  avg_valence: 0.444
+}
+{
+  track_count: 1000,
+  genre: 'power-pop',
+  avg_danceability: 0.473,
+  avg_energy: 0.802,
+  avg_valence: 0.615
+}
+{
+  track_count: 1000,
+  genre: 'gospel',
+  avg_danceability: 0.473,
+  avg_energy: 0.576,
+  avg_valence: 0.321
+}
+{
+  track_count: 1000,
+  genre: 'metal',
+  avg_danceability: 0.464,
+  avg_energy: 0.84,
+  avg_valence: 0.418
+}
+{
+  track_count: 1000,
+  genre: 'show-tunes',
+  avg_danceability: 0.464,
+  avg_energy: 0.399,
+  avg_valence: 0.379
+}
+{
+  track_count: 1000,
+  genre: 'disney',
+  avg_danceability: 0.463,
+  avg_energy: 0.303,
+  avg_valence: 0.369
+}
+{
+  track_count: 1000,
+  genre: 'grunge',
+  avg_danceability: 0.457,
+  avg_energy: 0.803,
+  avg_valence: 0.4
+}
+{
+  track_count: 1000,
+  genre: 'piano',
+  avg_danceability: 0.455,
+  avg_energy: 0.32,
+  avg_valence: 0.313
+}
+{
+  track_count: 1000,
+  genre: 'romance',
+  avg_danceability: 0.432,
+  avg_energy: 0.294,
+  avg_valence: 0.393
+}
+{
+  track_count: 1000,
+  genre: 'heavy-metal',
+  avg_danceability: 0.428,
+  avg_energy: 0.874,
+  avg_valence: 0.388
+}
+{
+  track_count: 1000,
+  genre: 'metalcore',
+  avg_danceability: 0.424,
+  avg_energy: 0.914,
+  avg_valence: 0.315
+}
+{
+  track_count: 1000,
+  genre: 'world-music',
+  avg_danceability: 0.415,
+  avg_energy: 0.533,
+  avg_valence: 0.25
+}
+{
+  track_count: 1000,
+  genre: 'classical',
+  avg_danceability: 0.382,
+  avg_energy: 0.19,
+  avg_valence: 0.381
+}
+{
+  track_count: 1000,
+  genre: 'death-metal',
+  avg_danceability: 0.368,
+  avg_energy: 0.931,
+  avg_valence: 0.248
+}
+{
+  track_count: 1000,
+  genre: 'ambient',
+  avg_danceability: 0.368,
+  avg_energy: 0.237,
+  avg_valence: 0.167
+}
+{
+  track_count: 1000,
+  genre: 'new-age',
+  avg_danceability: 0.348,
+  avg_energy: 0.215,
+  avg_valence: 0.183
+}
+{
+  track_count: 1000,
+  genre: 'opera',
+  avg_danceability: 0.314,
+  avg_energy: 0.317,
+  avg_valence: 0.215
+}
+{
+  track_count: 1000,
+  genre: 'iranian',
+  avg_danceability: 0.301,
+  avg_energy: 0.546,
+  avg_valence: 0.154
+}
+{
+  track_count: 1000,
+  genre: 'black-metal',
+  avg_danceability: 0.296,
+  avg_energy: 0.875,
+  avg_valence: 0.192
+}
+{
+  track_count: 1000,
+  genre: 'grindcore',
+  avg_danceability: 0.272,
+  avg_energy: 0.924,
+  avg_valence: 0.216
+}
+{
+  track_count: 1000,
+  genre: 'sleep',
+  avg_danceability: 0.168,
+  avg_energy: 0.342,
+  avg_valence: 0.058
+}
+
+=== 3.3 Найбільш танцювальний жанр (перший у рейтингу) ===
+{
+  track_count: 1000,
+  genre: 'kids',
+  avg_danceability: 0.779,
+  avg_energy: 0.613,
+  avg_valence: 0.681
+}
+
+=== Експеримент 3.1: топ-10 із порогом >= 1 трек ===
+{
+  track_count: 1,
+  artist: 'Bizarrap',
+  avg_popularity: 99
+}
+{
+  track_count: 1,
+  artist: 'Quevedo',
+  avg_popularity: 99
+}
+{
+  track_count: 3,
+  artist: 'Harry Styles',
+  avg_popularity: 92
+}
+{
+  track_count: 4,
+  artist: 'Luar La L',
+  avg_popularity: 90.5
+}
+{
+  track_count: 1,
+  artist: 'Beach Weather',
+  avg_popularity: 90
+}
+{
+  track_count: 1,
+  artist: 'Pablo Pesadilla',
+  avg_popularity: 88
+}
+{
+  track_count: 1,
+  artist: 'Polimá Westcoast',
+  avg_popularity: 88
+}
+{
+  track_count: 5,
+  artist: 'Olivia Rodrigo',
+  avg_popularity: 87.4
+}
+{
+  track_count: 4,
+  artist: 'BYOR',
+  avg_popularity: 87
+}
+{
+  track_count: 1,
+  artist: 'Lewis Capaldi',
+  avg_popularity: 87
+}
+
+=== Експеримент 3.1: топ-10 із порогом > 50 треків ===
+{
+  track_count: 60,
+  artist: 'The Neighbourhood',
+  avg_popularity: 75.6
+}
+{
+  track_count: 90,
+  artist: 'Halsey',
+  avg_popularity: 71.5
+}
+{
+  track_count: 86,
+  artist: 'Calvin Harris',
+  avg_popularity: 71
+}
+{
+  track_count: 184,
+  artist: 'BTS',
+  avg_popularity: 68.9
+}
+{
+  track_count: 51,
+  artist: 'Metallica',
+  avg_popularity: 68.8
+}
+{
+  track_count: 75,
+  artist: 'Adele',
+  avg_popularity: 67.6
+}
+{
+  track_count: 58,
+  artist: 'Zara Larsson',
+  avg_popularity: 66.7
+}
+{
+  track_count: 58,
+  artist: 'Lil Peep',
+  avg_popularity: 66.5
+}
+{
+  track_count: 75,
+  artist: 'Cigarettes After Sex',
+  avg_popularity: 66.3
+}
+{
+  track_count: 85,
+  artist: 'Nirvana',
+  avg_popularity: 65.2
+}
+
+=== Експеримент 3.3: жанри з >= 50 треками ===
+{
+  track_count: 1000,
+  genre: 'kids',
+  avg_danceability: 0.779,
+  avg_energy: 0.613,
+  avg_valence: 0.681
+}
+{
+  track_count: 1000,
+  genre: 'chicago-house',
+  avg_danceability: 0.766,
+  avg_energy: 0.733,
+  avg_valence: 0.587
+}
+{
+  track_count: 1000,
+  genre: 'reggaeton',
+  avg_danceability: 0.759,
+  avg_energy: 0.739,
+  avg_valence: 0.643
+}
+{
+  track_count: 1000,
+  genre: 'latino',
+  avg_danceability: 0.757,
+  avg_energy: 0.732,
+  avg_valence: 0.63
+}
+{
+  track_count: 1000,
+  genre: 'reggae',
+  avg_danceability: 0.745,
+  avg_energy: 0.726,
+  avg_valence: 0.648
+}
+{
+  track_count: 1000,
+  genre: 'hip-hop',
+  avg_danceability: 0.736,
+  avg_energy: 0.683,
+  avg_valence: 0.551
+}
+{
+  track_count: 1000,
+  genre: 'dancehall',
+  avg_danceability: 0.734,
+  avg_energy: 0.685,
+  avg_valence: 0.629
+}
+{
+  track_count: 1000,
+  genre: 'minimal-techno',
+  avg_danceability: 0.729,
+  avg_energy: 0.68,
+  avg_valence: 0.284
+}
+{
+  track_count: 1000,
+  genre: 'detroit-techno',
+  avg_danceability: 0.723,
+  avg_energy: 0.711,
+  avg_valence: 0.469
+}
+{
+  track_count: 1000,
+  genre: 'latin',
+  avg_danceability: 0.722,
+  avg_energy: 0.727,
+  avg_valence: 0.631
+}
+{
+  track_count: 1000,
+  genre: 'children',
+  avg_danceability: 0.716,
+  avg_energy: 0.495,
+  avg_valence: 0.694
+}
+{
+  track_count: 1000,
+  genre: 'deep-house',
+  avg_danceability: 0.71,
+  avg_energy: 0.742,
+  avg_valence: 0.447
+}
+{
+  track_count: 1000,
+  genre: 'sad',
+  avg_danceability: 0.692,
+  avg_energy: 0.462,
+  avg_valence: 0.422
+}
+{
+  track_count: 1000,
+  genre: 'dance',
+  avg_danceability: 0.688,
+  avg_energy: 0.709,
+  avg_valence: 0.553
+}
+{
+  track_count: 1000,
+  genre: 'study',
+  avg_danceability: 0.685,
+  avg_energy: 0.411,
+  avg_valence: 0.403
+}
+{
+  track_count: 1000,
+  genre: 'techno',
+  avg_danceability: 0.684,
+  avg_energy: 0.746,
+  avg_valence: 0.322
+}
+{
+  track_count: 1000,
+  genre: 'j-dance',
+  avg_danceability: 0.681,
+  avg_energy: 0.704,
+  avg_valence: 0.564
+}
+{
+  track_count: 1000,
+  genre: 'funk',
+  avg_danceability: 0.678,
+  avg_energy: 0.633,
+  avg_valence: 0.6
+}
+{
+  track_count: 1000,
+  genre: 'disco',
+  avg_danceability: 0.677,
+  avg_energy: 0.738,
+  avg_valence: 0.671
+}
+{
+  track_count: 1000,
+  genre: 'afrobeat',
+  avg_danceability: 0.67,
+  avg_energy: 0.703,
+  avg_valence: 0.699
+}
+{
+  track_count: 1000,
+  genre: 'house',
+  avg_danceability: 0.669,
+  avg_energy: 0.755,
+  avg_valence: 0.495
+}
+{
+  track_count: 1000,
+  genre: 'salsa',
+  avg_danceability: 0.668,
+  avg_energy: 0.725,
+  avg_valence: 0.815
+}
+{
+  track_count: 1000,
+  genre: 'party',
+  avg_danceability: 0.667,
+  avg_energy: 0.871,
+  avg_valence: 0.681
+}
+{
+  track_count: 1000,
+  genre: 'chill',
+  avg_danceability: 0.664,
+  avg_energy: 0.427,
+  avg_valence: 0.404
+}
+{
+  track_count: 1000,
+  genre: 'electronic',
+  avg_danceability: 0.653,
+  avg_energy: 0.695,
+  avg_valence: 0.392
+}
+{
+  track_count: 1000,
+  genre: 'electro',
+  avg_danceability: 0.652,
+  avg_energy: 0.665,
+  avg_valence: 0.467
+}
+{
+  track_count: 1000,
+  genre: 'french',
+  avg_danceability: 0.651,
+  avg_energy: 0.595,
+  avg_valence: 0.43
+}
+{
+  track_count: 1000,
+  genre: 'forro',
+  avg_danceability: 0.65,
+  avg_energy: 0.79,
+  avg_valence: 0.761
+}
+{
+  track_count: 1000,
+  genre: 'edm',
+  avg_danceability: 0.648,
+  avg_energy: 0.756,
+  avg_valence: 0.465
+}
+{
+  track_count: 999,
+  genre: 'k-pop',
+  avg_danceability: 0.648,
+  avg_energy: 0.676,
+  avg_valence: 0.557
+}
+{
+  track_count: 1000,
+  genre: 'breakbeat',
+  avg_danceability: 0.646,
+  avg_energy: 0.853,
+  avg_valence: 0.475
+}
+{
+  track_count: 1000,
+  genre: 'trip-hop',
+  avg_danceability: 0.635,
+  avg_energy: 0.622,
+  avg_valence: 0.478
+}
+{
+  track_count: 1000,
+  genre: 'pop',
+  avg_danceability: 0.63,
+  avg_energy: 0.606,
+  avg_valence: 0.506
+}
+{
+  track_count: 1000,
+  genre: 'malay',
+  avg_danceability: 0.629,
+  avg_energy: 0.578,
+  avg_valence: 0.502
+}
+{
+  track_count: 1000,
+  genre: 'progressive-house',
+  avg_danceability: 0.624,
+  avg_energy: 0.813,
+  avg_valence: 0.365
+}
+{
+  track_count: 1000,
+  genre: 'synth-pop',
+  avg_danceability: 0.621,
+  avg_energy: 0.713,
+  avg_valence: 0.586
+}
+{
+  track_count: 1000,
+  genre: 'turkish',
+  avg_danceability: 0.616,
+  avg_energy: 0.61,
+  avg_valence: 0.462
+}
+{
+  track_count: 1000,
+  genre: 'r-n-b',
+  avg_danceability: 0.614,
+  avg_energy: 0.638,
+  avg_valence: 0.633
+}
+{
+  track_count: 1000,
+  genre: 'indie-pop',
+  avg_danceability: 0.604,
+  avg_energy: 0.561,
+  avg_valence: 0.461
+}
+{
+  track_count: 1000,
+  genre: 'spanish',
+  avg_danceability: 0.604,
+  avg_energy: 0.708,
+  avg_valence: 0.548
+}
+{
+  track_count: 1000,
+  genre: 'club',
+  avg_danceability: 0.603,
+  avg_energy: 0.722,
+  avg_valence: 0.368
+}
+{
+  track_count: 1000,
+  genre: 'soul',
+  avg_danceability: 0.6,
+  avg_energy: 0.534,
+  avg_valence: 0.523
+}
+{
+  track_count: 1000,
+  genre: 'emo',
+  avg_danceability: 0.599,
+  avg_energy: 0.67,
+  avg_valence: 0.441
+}
+{
+  track_count: 1000,
+  genre: 'pop-film',
+  avg_danceability: 0.597,
+  avg_energy: 0.605,
+  avg_valence: 0.529
+}
+{
+  track_count: 1000,
+  genre: 'indian',
+  avg_danceability: 0.592,
+  avg_energy: 0.567,
+  avg_valence: 0.463
+}
+{
+  track_count: 1000,
+  genre: 'sertanejo',
+  avg_danceability: 0.592,
+  avg_energy: 0.71,
+  avg_valence: 0.619
+}
+{
+  track_count: 1000,
+  genre: 'swedish',
+  avg_danceability: 0.59,
+  avg_energy: 0.622,
+  avg_valence: 0.533
+}
+{
+  track_count: 1000,
+  genre: 'indie',
+  avg_danceability: 0.587,
+  avg_energy: 0.556,
+  avg_valence: 0.468
+}
+{
+  track_count: 1000,
+  genre: 'groove',
+  avg_danceability: 0.584,
+  avg_energy: 0.764,
+  avg_valence: 0.426
+}
+{
+  track_count: 1000,
+  genre: 'trance',
+  avg_danceability: 0.583,
+  avg_energy: 0.845,
+  avg_valence: 0.277
+}
+{
+  track_count: 1000,
+  genre: 'ska',
+  avg_danceability: 0.581,
+  avg_energy: 0.793,
+  avg_valence: 0.697
+}
+{
+  track_count: 1000,
+  genre: 'pagode',
+  avg_danceability: 0.578,
+  avg_energy: 0.712,
+  avg_valence: 0.688
+}
+{
+  track_count: 1000,
+  genre: 'comedy',
+  avg_danceability: 0.577,
+  avg_energy: 0.7,
+  avg_valence: 0.455
+}
+{
+  track_count: 1000,
+  genre: 'dub',
+  avg_danceability: 0.575,
+  avg_energy: 0.715,
+  avg_valence: 0.387
+}
+{
+  track_count: 1000,
+  genre: 'samba',
+  avg_danceability: 0.575,
+  avg_energy: 0.673,
+  avg_valence: 0.693
+}
+{
+  track_count: 1000,
+  genre: 'mpb',
+  avg_danceability: 0.574,
+  avg_energy: 0.58,
+  avg_valence: 0.556
+}
+{
+  track_count: 1000,
+  genre: 'honky-tonk',
+  avg_danceability: 0.571,
+  avg_energy: 0.367,
+  avg_valence: 0.632
+}
+{
+  track_count: 1000,
+  genre: 'blues',
+  avg_danceability: 0.569,
+  avg_energy: 0.582,
+  avg_valence: 0.604
+}
+{
+  track_count: 1000,
+  genre: 'brazil',
+  avg_danceability: 0.563,
+  avg_energy: 0.621,
+  avg_valence: 0.47
+}
+{
+  track_count: 1000,
+  genre: 'singer-songwriter',
+  avg_danceability: 0.562,
+  avg_energy: 0.434,
+  avg_valence: 0.414
+}
+{
+  track_count: 1000,
+  genre: 'songwriter',
+  avg_danceability: 0.562,
+  avg_energy: 0.434,
+  avg_valence: 0.414
+}
+{
+  track_count: 1000,
+  genre: 'rockabilly',
+  avg_danceability: 0.561,
+  avg_energy: 0.659,
+  avg_valence: 0.727
+}
+{
+  track_count: 1000,
+  genre: 'alternative',
+  avg_danceability: 0.56,
+  avg_energy: 0.72,
+  avg_valence: 0.496
+}
+{
+  track_count: 1000,
+  genre: 'folk',
+  avg_danceability: 0.559,
+  avg_energy: 0.546,
+  avg_valence: 0.491
+}
+{
+  track_count: 1000,
+  genre: 'country',
+  avg_danceability: 0.555,
+  avg_energy: 0.597,
+  avg_valence: 0.521
+}
+{
+  track_count: 1000,
+  genre: 'happy',
+  avg_danceability: 0.553,
+  avg_energy: 0.911,
+  avg_valence: 0.327
+}
+{
+  track_count: 1000,
+  genre: 'j-pop',
+  avg_danceability: 0.552,
+  avg_energy: 0.68,
+  avg_valence: 0.542
+}
+{
+  track_count: 1000,
+  genre: 'rock-n-roll',
+  avg_danceability: 0.55,
+  avg_energy: 0.527,
+  avg_valence: 0.67
+}
+{
+  track_count: 1000,
+  genre: 'acoustic',
+  avg_danceability: 0.55,
+  avg_energy: 0.435,
+  avg_valence: 0.424
+}
+{
+  track_count: 1000,
+  genre: 'j-idol',
+  avg_danceability: 0.549,
+  avg_energy: 0.869,
+  avg_valence: 0.578
+}
+{
+  track_count: 1000,
+  genre: 'cantopop',
+  avg_danceability: 0.548,
+  avg_energy: 0.462,
+  avg_valence: 0.394
+}
+{
+  track_count: 1000,
+  genre: 'mandopop',
+  avg_danceability: 0.547,
+  avg_energy: 0.498,
+  avg_valence: 0.35
+}
+{
+  track_count: 1000,
+  genre: 'hardcore',
+  avg_danceability: 0.546,
+  avg_energy: 0.842,
+  avg_valence: 0.496
+}
+{
+  track_count: 1000,
+  genre: 'rock',
+  avg_danceability: 0.544,
+  avg_energy: 0.679,
+  avg_valence: 0.539
+}
+{
+  track_count: 1000,
+  genre: 'guitar',
+  avg_danceability: 0.54,
+  avg_energy: 0.325,
+  avg_valence: 0.432
+}
+{
+  track_count: 1000,
+  genre: 'hardstyle',
+  avg_danceability: 0.539,
+  avg_energy: 0.901,
+  avg_valence: 0.312
+}
+{
+  track_count: 1000,
+  genre: 'tango',
+  avg_danceability: 0.538,
+  avg_energy: 0.373,
+  avg_valence: 0.584
+}
+{
+  track_count: 1000,
+  genre: 'anime',
+  avg_danceability: 0.537,
+  avg_energy: 0.674,
+  avg_valence: 0.434
+}
+{
+  track_count: 1000,
+  genre: 'drum-and-bass',
+  avg_danceability: 0.535,
+  avg_energy: 0.877,
+  avg_valence: 0.321
+}
+{
+  track_count: 1000,
+  genre: 'bluegrass',
+  avg_danceability: 0.535,
+  avg_energy: 0.53,
+  avg_valence: 0.635
+}
+{
+  track_count: 1000,
+  genre: 'alt-rock',
+  avg_danceability: 0.534,
+  avg_energy: 0.754,
+  avg_valence: 0.518
+}
+{
+  track_count: 1000,
+  genre: 'industrial',
+  avg_danceability: 0.53,
+  avg_energy: 0.862,
+  avg_valence: 0.425
+}
+{
+  track_count: 1000,
+  genre: 'idm',
+  avg_danceability: 0.528,
+  avg_energy: 0.555,
+  avg_valence: 0.303
+}
+{
+  track_count: 1000,
+  genre: 'german',
+  avg_danceability: 0.524,
+  avg_energy: 0.532,
+  avg_valence: 0.379
+}
+{
+  track_count: 1000,
+  genre: 'dubstep',
+  avg_danceability: 0.518,
+  avg_energy: 0.759,
+  avg_valence: 0.272
+}
+{
+  track_count: 1000,
+  genre: 'jazz',
+  avg_danceability: 0.51,
+  avg_energy: 0.353,
+  avg_valence: 0.49
+}
+{
+  track_count: 1000,
+  genre: 'j-rock',
+  avg_danceability: 0.509,
+  avg_energy: 0.761,
+  avg_valence: 0.538
+}
+{
+  track_count: 1000,
+  genre: 'punk-rock',
+  avg_danceability: 0.507,
+  avg_energy: 0.81,
+  avg_valence: 0.567
+}
+{
+  track_count: 1000,
+  genre: 'psych-rock',
+  avg_danceability: 0.503,
+  avg_energy: 0.562,
+  avg_valence: 0.565
+}
+{
+  track_count: 1000,
+  genre: 'british',
+  avg_danceability: 0.501,
+  avg_energy: 0.507,
+  avg_valence: 0.44
+}
+{
+  track_count: 1000,
+  genre: 'punk',
+  avg_danceability: 0.5,
+  avg_energy: 0.81,
+  avg_valence: 0.556
+}
+{
+  track_count: 1000,
+  genre: 'garage',
+  avg_danceability: 0.484,
+  avg_energy: 0.744,
+  avg_valence: 0.518
+}
+{
+  track_count: 1000,
+  genre: 'hard-rock',
+  avg_danceability: 0.482,
+  avg_energy: 0.795,
+  avg_valence: 0.514
+}
+{
+  track_count: 1000,
+  genre: 'goth',
+  avg_danceability: 0.479,
+  avg_energy: 0.741,
+  avg_valence: 0.444
+}
+{
+  track_count: 1000,
+  genre: 'power-pop',
+  avg_danceability: 0.473,
+  avg_energy: 0.802,
+  avg_valence: 0.615
+}
+{
+  track_count: 1000,
+  genre: 'gospel',
+  avg_danceability: 0.473,
+  avg_energy: 0.576,
+  avg_valence: 0.321
+}
+{
+  track_count: 1000,
+  genre: 'metal',
+  avg_danceability: 0.464,
+  avg_energy: 0.84,
+  avg_valence: 0.418
+}
+{
+  track_count: 1000,
+  genre: 'show-tunes',
+  avg_danceability: 0.464,
+  avg_energy: 0.399,
+  avg_valence: 0.379
+}
+{
+  track_count: 1000,
+  genre: 'disney',
+  avg_danceability: 0.463,
+  avg_energy: 0.303,
+  avg_valence: 0.369
+}
+{
+  track_count: 1000,
+  genre: 'grunge',
+  avg_danceability: 0.457,
+  avg_energy: 0.803,
+  avg_valence: 0.4
+}
+{
+  track_count: 1000,
+  genre: 'piano',
+  avg_danceability: 0.455,
+  avg_energy: 0.32,
+  avg_valence: 0.313
+}
+{
+  track_count: 1000,
+  genre: 'romance',
+  avg_danceability: 0.432,
+  avg_energy: 0.294,
+  avg_valence: 0.393
+}
+{
+  track_count: 1000,
+  genre: 'heavy-metal',
+  avg_danceability: 0.428,
+  avg_energy: 0.874,
+  avg_valence: 0.388
+}
+{
+  track_count: 1000,
+  genre: 'metalcore',
+  avg_danceability: 0.424,
+  avg_energy: 0.914,
+  avg_valence: 0.315
+}
+{
+  track_count: 1000,
+  genre: 'world-music',
+  avg_danceability: 0.415,
+  avg_energy: 0.533,
+  avg_valence: 0.25
+}
+{
+  track_count: 1000,
+  genre: 'classical',
+  avg_danceability: 0.382,
+  avg_energy: 0.19,
+  avg_valence: 0.381
+}
+{
+  track_count: 1000,
+  genre: 'death-metal',
+  avg_danceability: 0.368,
+  avg_energy: 0.931,
+  avg_valence: 0.248
+}
+{
+  track_count: 1000,
+  genre: 'ambient',
+  avg_danceability: 0.368,
+  avg_energy: 0.237,
+  avg_valence: 0.167
+}
+{
+  track_count: 1000,
+  genre: 'new-age',
+  avg_danceability: 0.348,
+  avg_energy: 0.215,
+  avg_valence: 0.183
+}
+{
+  track_count: 1000,
+  genre: 'opera',
+  avg_danceability: 0.314,
+  avg_energy: 0.317,
+  avg_valence: 0.215
+}
+{
+  track_count: 1000,
+  genre: 'iranian',
+  avg_danceability: 0.301,
+  avg_energy: 0.546,
+  avg_valence: 0.154
+}
+{
+  track_count: 1000,
+  genre: 'black-metal',
+  avg_danceability: 0.296,
+  avg_energy: 0.875,
+  avg_valence: 0.192
+}
+{
+  track_count: 1000,
+  genre: 'grindcore',
+  avg_danceability: 0.272,
+  avg_energy: 0.924,
+  avg_valence: 0.216
+}
+{
+  track_count: 1000,
+  genre: 'sleep',
+  avg_danceability: 0.168,
+  avg_energy: 0.342,
+  avg_valence: 0.058
+}
+
+=== Експеримент 3.3: переможець із порогом >= 50 ===
+{
+  track_count: 1000,
+  genre: 'kids',
+  avg_danceability: 0.779,
+  avg_energy: 0.613,
+  avg_valence: 0.681
+}
